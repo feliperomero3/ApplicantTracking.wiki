@@ -4,6 +4,6 @@ Applicant Tracking será una aplicación Web para reclutamiento y administració
 
 ## Requisitos funcionales
 1. Guardar de cada candidato  
-    a. Nombre completo (separado por apellidos paterno y materno, nombres).
-    b. Fecha de nacimiento.
-    c.  
+    a. Nombre completo (separado por apellidos paterno y materno, nombres).  
+    b. Fecha de nacimiento.  
+    c. 
