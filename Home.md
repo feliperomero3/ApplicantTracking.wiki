@@ -33,6 +33,6 @@ la gestión y comunicación con el solicitante durante el proceso de reclutamien
 
 ## User stories
 
-1. Como usuario administrador, requiero dar de alta nuevas vancantes laborales para recibir solicitudes en línea.
+1. Como usuario administrador, requiero dar de alta nuevas vacantes laborales para recibir solicitudes en línea.
 2. Lorem.
 3. 
