@@ -2,7 +2,7 @@
 
 El Sistema de Seguimiento del Solicitante o ATS (del inglés *Applicant Tracking System*) 
 tiene como objetivo principal proveer una plataforma central que facilite 
-la gestión y comunicación con el solicitante durante el proceso de reclutamiento.
+la gestión y comunicación con el candidato durante el proceso de reclutamiento.
 
 *Nombres alternativos*
 - Sistema de Reclutamiento y Selección de Personal
